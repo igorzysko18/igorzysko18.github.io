@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zysko Software</title>
+<meta name="description" content="Apps pequenos e diretos: Quando pinga? e Nosso Treino. Sem conta, sem anúncio, os dados ficam no seu aparelho.">
+<meta name="theme-color" content="#f5f6f7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#121518" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="img/nosso-treino.png">
+<style>
+  :root {
+    --bg: #f5f6f7; --card: #ffffff; --line: #e1e4e8;
+    --text: #15191e; --muted: #5b6470; --ink-on: #ffffff;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121518; --card: #1a1e23; --line: #2b3138;
+      --text: #eceff2; --muted: #9aa3ad; --ink-on: #121518;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 72px 20px 48px; }
+  header { margin-bottom: 40px; }
+  .marca { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 14px; }
+  h1 { font-size: 30px; line-height: 1.2; font-weight: 650; letter-spacing: -.01em; margin: 0 0 12px; }
+  header p { color: var(--muted); margin: 0; max-width: 34em; }
+
+  .app {
+    background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+    padding: 24px; margin-bottom: 16px;
+    display: grid; grid-template-columns: 64px 1fr; gap: 4px 20px;
+  }
+  .app img { width: 64px; height: 64px; border-radius: 14px; grid-row: span 3; }
+  .app h2 { font-size: 19px; font-weight: 650; margin: 0; line-height: 1.3; }
+  .app p { margin: 0; color: var(--muted); }
+  .acoes { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 8px; min-height: 44px;
+    padding: 0 18px; border-radius: 8px; font-size: 15px; font-weight: 600;
+    text-decoration: none; border: 1px solid var(--text);
+  }
+  .btn.cheio { background: var(--text); color: var(--ink-on); }
+  .btn.vazio { color: var(--text); }
+  .btn svg { width: 18px; height: 18px; flex: none; }
+  .btn:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+
+  .nota { font-size: 14px; color: var(--muted); margin: 28px 0 0; }
+  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 14px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 6px 20px; }
+  footer a { color: inherit; }
+
+  @media (max-width: 480px) {
+    main { padding-top: 48px; }
+    h1 { font-size: 26px; }
+    .app { grid-template-columns: 1fr; padding: 20px; }
+    .app img { grid-row: auto; margin-bottom: 12px; }
+    .btn { flex: 1; justify-content: center; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="marca">Zysko Software</p>
+    <h1>Apps pequenos que fazem uma coisa bem.</h1>
+    <p>Sem conta e sem anúncio. Os seus dados ficam no seu aparelho e não passam por servidor nenhum.</p>
+  </header>
+
+  <section class="app">
+    <img src="img/quando-pinga.png" alt="">
+    <h2>Quando pinga?</h2>
+    <p>Contagem regressiva até o salário, os vales, o 13º, as férias e a PLR caírem na conta, seguindo as regras da CLT, os feriados e os dias bancários.</p>
+    <div class="acoes">
+      <a class="btn cheio" href="https://github.com/igorzysko18/quando-pinga/releases/latest/download/quando-pinga.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        Baixar para Android
+      </a>
+      <a class="btn vazio" href="/quando-pinga/">Usar no navegador</a>
+    </div>
+  </section>
+
+  <section class="app">
+    <img src="img/nosso-treino.png" alt="">
+    <h2>Nosso Treino</h2>
+    <p>Ficha de treino de academia: carga e repetição por série, cronômetro de descanso e o aviso de quando é hora de subir o peso. Funciona sem internet.</p>
+    <div class="acoes">
+      <a class="btn cheio" href="https://github.com/igorzysko18/nosso-treino/releases/latest/download/nosso-treino.apk">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>
+        Baixar para Android
+      </a>
+      <a class="btn vazio" href="/nosso-treino/">Usar no navegador</a>
+    </div>
+  </section>
+
+  <p class="nota">No iPhone, abra o app no navegador e toque em Compartilhar › Adicionar à Tela de Início. Ele passa a abrir como um app.</p>
+
+  <footer>
+    <span>Zysko Software</span>
+    <a href="mailto:zyskodev@gmail.com">zyskodev@gmail.com</a>
+    <a href="https://github.com/igorzysko18">GitHub</a>
+  </footer>
+</main>
+</body>
+</html>

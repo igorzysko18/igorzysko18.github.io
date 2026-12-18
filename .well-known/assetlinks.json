@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.igorzysko.nossotreino",
+      "sha256_cert_fingerprints": ["7F:6C:35:08:09:30:FF:5D:DA:5A:72:5A:5A:90:0A:48:D1:B8:E9:AF:0A:7D:B8:80:5C:90:EE:AA:A2:18:0F:AC"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.igorzysko.quandopinga",
+      "sha256_cert_fingerprints": ["BD:31:B2:78:09:43:C4:E8:2F:53:40:73:A6:7D:7E:62:3B:7C:B5:88:7D:B6:3E:A8:F5:62:67:05:8C:06:3A:F3"]
+    }
+  }
+]
